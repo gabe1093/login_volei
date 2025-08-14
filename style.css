@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: url('istockphoto-1880868639-612x612.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Alinha horizontalmente */
+    align-items: center;     /* Alinha verticalmente */
+    color: #fff;
+  }
+  
+  .form-container {
+    background-color: rgba(0, 0, 0, 0.75); /* Fundo translúcido */
+    max-width: 500px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #000;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #0fc9f8;
+  }
+  
+  form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  form input,
+  form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 4px;
+  }
+  
+  form input:focus,
+  form select:focus {
+    outline: 2px solid #0fc9f8;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #0fc9f8;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: rgb(64, 255, 0);
+  }
+ 
